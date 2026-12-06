@@ -1,6 +1,6 @@
-# lsharden-public
+# disable-ipv6
 
-`lsharden` 的公开一键脚本仓库。完整工具源码仓库保持私有；这里只放可公开执行的独立脚本。
+Linux IPv6 一键关闭/恢复脚本。完整工具 `lsharden` 的源码仓库保持私有；这里只放可公开执行的独立脚本。
 
 ## 一键关闭 IPv6（Debian / Ubuntu / Linux）
 
