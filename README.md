@@ -7,7 +7,7 @@
 先下载到 `/tmp`，检查后再执行：
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/CatieZ/lsharden-public/main/disable-ipv6.sh -o /tmp/disable-ipv6.sh
+curl -fsSL https://raw.githubusercontent.com/CatieZ/disable-ipv6/main/disable-ipv6.sh -o /tmp/disable-ipv6.sh
 less /tmp/disable-ipv6.sh
 sudo bash /tmp/disable-ipv6.sh --status
 sudo bash /tmp/disable-ipv6.sh
@@ -16,13 +16,13 @@ sudo bash /tmp/disable-ipv6.sh
 真正的一条命令：
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/CatieZ/lsharden-public/main/disable-ipv6.sh -o /tmp/disable-ipv6.sh && sudo bash /tmp/disable-ipv6.sh
+curl -fsSL https://raw.githubusercontent.com/CatieZ/disable-ipv6/main/disable-ipv6.sh -o /tmp/disable-ipv6.sh && sudo bash /tmp/disable-ipv6.sh
 ```
 
 也可以直接管道执行，但必须加 `--yes`，否则脚本的交互确认无法从管道读取：
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/CatieZ/lsharden-public/main/disable-ipv6.sh | sudo bash -s -- --yes
+curl -fsSL https://raw.githubusercontent.com/CatieZ/disable-ipv6/main/disable-ipv6.sh | sudo bash -s -- --yes
 ```
 
 ## 其他用法
